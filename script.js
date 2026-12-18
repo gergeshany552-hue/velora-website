@@ -1,3 +1,4 @@
+
 // VELORA website interactions
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -43,9 +44,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
 
-  // Contact form: opens the visitor's email app.
-  // Replace the placeholder with the real VELORA email before publishing.
+  // Contact form
   const contactForm = document.querySelector("#contact-form");
+
   if (contactForm) {
     contactForm.addEventListener("submit", (event) => {
       event.preventDefault();
@@ -61,7 +62,7 @@ document.addEventListener("DOMContentLoaded", () => {
       );
 
       window.location.href =
-        `mailto:YOUR_EMAIL_ADDRESS_HERE?subject=${subject}&body=${body}`;
+        `mailto:gergeshany552@gmail.com?subject=${subject}&body=${body}`;
     });
   }
 });
